@@ -1,0 +1,16 @@
+[package]
+name = "rapid-wallet-cli"
+version = "0.1.0"
+edition = "2021"
+description = "Rapid Wallet CLI — create, send, check balances from terminal"
+
+[[bin]]
+name = "rapid-wallet"
+path = "src/main.rs"
+
+[dependencies]
+rapid-wallet-core = { path = "../../core" }
+solana-sdk = "2"
+tokio = { version = "1", features = ["full"] }
+bs58 = "0.5"
+hex = "0.4"

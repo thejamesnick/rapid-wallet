@@ -1,0 +1,19 @@
+# Rust
+target/
+Cargo.lock
+
+# Platform
+*.dll
+*.so
+*.dylib
+*.wasm
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Secrets
+.env
+wallet.enc
